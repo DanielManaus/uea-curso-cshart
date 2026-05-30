@@ -1,0 +1,17 @@
+services:
+  livraria-postgres:
+    image: postgres:15
+    container_name: livrariaonline-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: livrariaonline_db
+      POSTGRES_USER: livraria_user
+      POSTGRES_PASSWORD: livraria_password
+    ports:
+      - "5433:5432"
+    volumes:
+      - livrariaonline_pgdata:/var/lib/postgresql/data
+      - ./init:/docker-entrypoint-initdb.d
+
+volumes:
+  livrariaonline_pgdata:

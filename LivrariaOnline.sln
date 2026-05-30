@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LivrariaOnline.API", "LivrariaOnline.API\LivrariaOnline.API.csproj", "{BBB8CA60-45E3-4235-AD61-3C15140E6C59}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LivrariaOnline.Application", "LivrariaOnline.Application\LivrariaOnline.Application.csproj", "{EC319765-81E0-4964-9195-F3B1E033500B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LivrariaOnline.Domain", "LivrariaOnline.Domain\LivrariaOnline.Domain.csproj", "{100E1AAC-EFDE-4A88-AA80-0AA3D0C47BF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LivrariaOnline.Exceptions", "LivrariaOnline.Exceptions\LivrariaOnline.Exceptions.csproj", "{644D0FED-14B3-4F8C-A39F-47650B83A105}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LivrariaOnline.Infrastructure", "LivrariaOnline.Infrastructure\LivrariaOnline.Infrastructure.csproj", "{14F98852-AF86-4730-A170-85230E430F03}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BBB8CA60-45E3-4235-AD61-3C15140E6C59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBB8CA60-45E3-4235-AD61-3C15140E6C59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBB8CA60-45E3-4235-AD61-3C15140E6C59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BBB8CA60-45E3-4235-AD61-3C15140E6C59}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EC319765-81E0-4964-9195-F3B1E033500B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC319765-81E0-4964-9195-F3B1E033500B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC319765-81E0-4964-9195-F3B1E033500B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC319765-81E0-4964-9195-F3B1E033500B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{100E1AAC-EFDE-4A88-AA80-0AA3D0C47BF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{100E1AAC-EFDE-4A88-AA80-0AA3D0C47BF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{100E1AAC-EFDE-4A88-AA80-0AA3D0C47BF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{100E1AAC-EFDE-4A88-AA80-0AA3D0C47BF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{644D0FED-14B3-4F8C-A39F-47650B83A105}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{644D0FED-14B3-4F8C-A39F-47650B83A105}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{644D0FED-14B3-4F8C-A39F-47650B83A105}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{644D0FED-14B3-4F8C-A39F-47650B83A105}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14F98852-AF86-4730-A170-85230E430F03}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14F98852-AF86-4730-A170-85230E430F03}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14F98852-AF86-4730-A170-85230E430F03}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14F98852-AF86-4730-A170-85230E430F03}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,88 @@
+@baseUrl = http://localhost:5164
+@token = cole_o_token_aqui
+
+### Registrar usuario
+POST {{baseUrl}}/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Maria Silva",
+  "email": "maria@email.com",
+  "password": "123456"
+}
+
+### Login
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "maria@email.com",
+  "password": "123456"
+}
+
+### Dados do usuario autenticado
+GET {{baseUrl}}/api/auth/me
+Authorization: Bearer {{token}}
+
+### Criar autor
+POST {{baseUrl}}/api/authors
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Machado de Assis",
+  "biography": "Autor brasileiro do Realismo."
+}
+
+### Criar categoria
+POST {{baseUrl}}/api/categories
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Literatura Brasileira",
+  "description": "Livros de autores brasileiros."
+}
+
+### Criar livro
+POST {{baseUrl}}/api/books
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "title": "Clean Architecture",
+  "isbn": "9780134494166",
+  "description": "Livro sobre arquitetura de software e organizacao de sistemas.",
+  "price": 149.90,
+  "stockQuantity": 10,
+  "authorId": 1,
+  "categoryId": 1
+}
+
+### Listar livros
+GET {{baseUrl}}/api/books
+
+### Filtrar livros por categoria
+GET {{baseUrl}}/api/books?categoryId=1
+
+### Criar pedido
+POST {{baseUrl}}/api/orders
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "items": [
+    {
+      "bookId": 1,
+      "quantity": 2
+    }
+  ]
+}
+
+### Meus pedidos
+GET {{baseUrl}}/api/orders/mine
+Authorization: Bearer {{token}}
+
+### Relatorio ADO.NET
+GET {{baseUrl}}/api/reports/top-selling-books?limit=5
+Authorization: Bearer {{token}}
